@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Para Priscila</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@500;700&display=swap">
+<style>
+:root{color-scheme:dark;--night:#2b0a1c;--wine:#5a1433;--rose:#f58fa8;--blush:#ffe1e4;--red:#ff4d6d}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--night);color:var(--blush);font:500 17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+h1,h2{font:700 clamp(42px,12vw,52px)/1.05 Caveat,cursive;margin:0;text-wrap:balance}
+p{margin:0}
+button{font:700 18px/1.2 Nunito,system-ui,sans-serif;color:inherit;border:0;background:none;cursor:pointer;touch-action:manipulation}
+button:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.go{background:var(--red);color:#2b0a1c;border-radius:99px;padding:15px 30px;min-height:50px}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:-1}
+.s{display:none;min-height:100%;flex-direction:column;align-items:center;justify-content:center;gap:22px;padding:32px 20px;text-align:center;max-width:520px;margin:auto}
+.s.on{display:flex;animation:in .7s ease-out}
+.off{visibility:hidden}
+#moon{transition:opacity .6s}body:has(#s2.on) #moon{opacity:.13}
+@keyframes in{from{opacity:0;transform:translateY(18px)}}
+@keyframes tw{50%{opacity:.25}}
+@keyframes beat{0%,40%,100%{transform:scale(1)}20%{transform:scale(1.07)}}
+.st{animation:tw 3s infinite}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<svg id="sky" viewBox="0 0 400 800" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b0a1c"/><stop offset="1" stop-color="#8a2347"/></linearGradient></defs>
+<rect id="bg" width="400" height="800" fill="url(#g)"/>
+<g id="stars" fill="#ffe1e4"></g>
+<g id="moon"><circle cx="306" cy="128" r="74" fill="#f58fa8" opacity=".14"/><circle cx="306" cy="128" r="50" fill="#ffd3d8"/><circle cx="290" cy="116" r="9" fill="#f7b3c0"/><circle cx="321" cy="142" r="13" fill="#f7b3c0"/><circle cx="318" cy="103" r="5" fill="#f7b3c0"/></g>
+<g id="hills"><path d="M0 690Q90 630 200 676T400 650V800H0z" fill="#6b1a3a"/>
+<path d="M0 742Q120 690 240 734T400 716V800H0z" fill="#3f0f27"/></g>
+</svg>
+
+<style>
+#env{position:relative;width:min(300px,78vw);padding:0;animation:beat 2.6s infinite}
+#env svg{display:block;width:100%;overflow:visible}
+#flap{transform-origin:150px 40px;transition:transform .6s ease-in}
+#paper{transition:transform .8s .45s ease-out}
+.open #flap{transform:scaleY(-.75)}
+.open #paper{transform:translateY(-62px)}
+#env.open{animation:none}
+</style>
+<section class="s on" id="s0">
+<h1>Para Priscila</h1>
+<button id="env" aria-label="Abrir la carta">
+<svg viewBox="0 0 300 220">
+<path d="M10 40H290V200Q290 212 278 212H22Q10 212 10 200z" fill="#c93a5c"/>
+<g id="back"></g>
+<g id="paper"><rect x="30" y="48" width="240" height="140" rx="5" fill="#fff4f2"/><path d="M52 76H200M52 96H236M52 116H180" stroke="#f0bcc5" stroke-width="5" stroke-linecap="round"/></g>
+<path d="M10 40L150 142 290 40V200Q290 212 278 212H22Q10 212 10 200z" fill="#f58fa8"/>
+<path d="M14 208L128 126M286 208L172 126" stroke="#dc6f8b" stroke-width="3"/>
+<g id="flap"><path d="M10 40H290L162 146Q150 155 138 146z" fill="#ffabbc"/><path d="M150 152C116 128 122 104 137 104 145 104 150 112 150 112S155 104 163 104C178 104 184 128 150 152z" fill="#ff4d6d" stroke="#c9284a" stroke-width="2"/></g>
+</svg></button>
+<p>Ábrelo</p>
+</section>
+
+<style>
+#card{background:#fff4f2;color:#4a1029;border-radius:6px;padding:30px 24px;text-align:left;font:500 34px/1.25 Caveat,cursive;box-shadow:0 14px 0 -6px #c93a5c;white-space:pre-line;width:100%}
+#card i{visibility:hidden;font-style:normal}
+</style>
+<section class="s" id="s1">
+<div id="card">Mi chica:
+
+No es lo que tú piensas, yo solo quiero estar contigo.
+
+Perdóname, Priscila :,c
+
+Alex</div>
+<button class="go off" id="b1">Sigue</button>
+</section>
+
+<style>
+#fl{display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%}
+#fl button{padding:6px;border-radius:20px;min-height:176px;display:flex;flex-direction:column;align-items:center;gap:6px;font:700 24px/1.1 Caveat,cursive}
+#fl svg{width:104px;transition:transform .6s cubic-bezier(.3,1.6,.5,1);transform:scale(.72) rotate(-30deg)}
+#fl .on svg{transform:none}
+#fl span{opacity:0;transition:opacity .5s .2s}
+#fl .on span{opacity:1}
+@media (min-width:700px){#s2{max-width:800px}#fl{grid-template-columns:repeat(4,1fr)}}
+#big{width:88px;display:block;margin:auto}
+#big path{fill:transparent;stroke:var(--red);stroke-width:4;transition:fill .8s}
+#big.on path{fill:var(--red)}
+#big.on{animation:beat 1.4s infinite}
+</style>
+<section class="s" id="s2">
+<h2>Lo que me gusta de ti</h2>
+<p id="hint">Aplasta las flores</p>
+<div id="fl"></div>
+<svg id="big" viewBox="0 0 100 92" aria-hidden="true"><path d="M50 86C-14 44 8 6 28 6 42 6 50 20 50 20S58 6 72 6C92 6 114 44 50 86z"/></svg>
+<button class="go off" id="b2">Ya la última</button>
+</section>
+
+<style>
+#yes{font-size:22px;padding:18px 52px;transition:transform .3s}
+#area{position:relative;width:100%;height:230px}
+#no{position:absolute;left:50%;top:10px;margin-left:-70px;width:140px;min-height:50px;padding:8px;border-radius:99px;background:var(--blush);color:#5a1433;font-size:16px;transition:transform .22s ease-out;touch-action:none}
+.h{position:fixed;left:50%;top:50%;width:30px;pointer-events:none}
+</style>
+<section class="s" id="s3">
+<h2>¿Me perdonas, mi chica?</h2>
+<p>Piensa bien jaja</p>
+<button class="go" id="yes">Sí</button>
+<div id="area"><button id="no">No</button></div>
+</section>
+
+<section class="s" id="s4">
+<svg viewBox="0 0 100 92" width="150" style="animation:beat 1.4s infinite" aria-hidden="true"><path d="M50 86C-14 44 8 6 28 6 42 6 50 20 50 20S58 6 72 6C92 6 114 44 50 86z" fill="#ff4d6d"/><path d="M22 34Q22 20 34 18" fill="none" stroke="#ffc2cd" stroke-width="6" stroke-linecap="round"/></svg>
+<h2>Sabía que sí jaja</h2>
+<p>Gracias, mi chica</p>
+<button class="go" id="more">Otra vez</button>
+</section>
+
+<script>
+{
+const $=i=>document.getElementById(i), calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const go=n=>{document.querySelectorAll('.s').forEach((s,i)=>s.classList.toggle('on',i===n));scrollTo(0,0)};
+
+// estrellas
+let st='';
+for(let i=0;i<70;i++)st+=`<circle class="st" style="animation-delay:-${(i*.37%3).toFixed(2)}s" cx="${i*137%400}" cy="${i*89%600}" r="${.7+i%3*.5}"/>`;
+$('stars').innerHTML=st;
+
+// en pantallas anchas (pc) el cielo se estira para que se vean la luna y las estrellas
+const cielo=()=>{
+  const a=innerWidth/innerHeight, w=a>.75?800*a:400, f=w/400;
+  $('sky').setAttribute('viewBox',`0 0 ${w} 800`);
+  $('bg').setAttribute('width',w);
+  $('hills').setAttribute('transform',`scale(${f} 1)`);
+  $('moon').setAttribute('transform',`translate(${f>1?w*.84-306:0} 0)`);
+  document.querySelectorAll('.st').forEach((c,i)=>c.setAttribute('cx',i*137%400*f));
+};
+cielo(); addEventListener('resize',cielo);
+
+// carta que se escribe sola
+const card=$('card'), text=card.textContent;
+let timer;
+const end=()=>{clearInterval(timer);card.textContent=text;$('b1').classList.remove('off')};
+const write=()=>{
+  if(calm)return end();
+  const a=document.createElement('span'), b=document.createElement('i');
+  let n=0; card.replaceChildren(a,b); b.textContent=text;
+  timer=setInterval(()=>{n++;a.textContent=text.slice(0,n);b.textContent=text.slice(n);if(n>=text.length)end()},42);
+};
+card.onclick=end;
+let opened=false;
+$('env').onclick=()=>{if(opened)return;opened=true;$('env').classList.add('open');setTimeout(()=>{go(1);write()},calm?0:1500)};
+$('b1').onclick=()=>go(2);
+
+// flores: aquí se cambian los textos
+const likes=[['Me encanta tu actitud','#ff4d6d'],['Que eres hermosa','#ffabbc'],['Como te enojas a veces','#ff8a5c'],['En sí, todo','#ffe1e4']];
+$('fl').innerHTML=likes.map(([t,c])=>`<button aria-label="Flor"><svg viewBox="0 0 100 100" aria-hidden="true">${[0,60,120,180,240,300].map(r=>`<ellipse cx="50" cy="25" rx="15" ry="22" fill="${c}" stroke="#5a1433" stroke-opacity=".35" stroke-width="1.5" transform="rotate(${r} 50 50)"/>`).join('')}<circle cx="50" cy="50" r="13" fill="#ffc94d"/><circle cx="47" cy="47" r="5" fill="#ffe08f"/></svg><span>${t}</span></button>`).join('');
+$('fl').onclick=e=>{
+  const b=e.target.closest('button'); if(!b)return;
+  b.classList.add('on'); b.setAttribute('aria-label',b.textContent);
+  if($('fl').querySelectorAll('.on').length===likes.length){$('hint').textContent='Sioq';$('big').classList.add('on');$('b2').classList.remove('off');$('b2').scrollIntoView({behavior:calm?'auto':'smooth',block:'end'})}
+};
+$('b2').onclick=()=>go(3);
+
+// el No que se escapa
+const says=['No','¿Segura?','Casi','Uy, no','Por aquí no','Dale al Sí','Ya pues','Ándale'];
+let k=0,last=0,x=0,y=0;
+const run=e=>{
+  e.preventDefault();
+  if(Date.now()-last<160)return; last=Date.now();
+  const mx=($('area').clientWidth-140)/2, my=$('area').clientHeight-64;
+  let nx,ny,t=0;
+  do{nx=(Math.random()*2-1)*mx;ny=Math.random()*my}while(Math.hypot(nx-x,ny-y)<90&&++t<40);
+  x=nx;y=ny;k++;
+  $('no').style.transform=`translate(${x}px,${y}px)`;
+  $('no').textContent=says[k%says.length];
+  $('yes').style.transform=`scale(${Math.min(1.3,1+k*.04)})`;
+};
+for(const ev of['pointerenter','pointerdown','click'])$('no').addEventListener(ev,run);
+
+// lluvia de corazones
+const burst=()=>{
+  if(calm)return;
+  for(let i=0;i<36;i++){
+    const d=document.createElement('div'); d.className='h';
+    d.innerHTML=`<svg viewBox="0 0 100 92"><path fill="${['#ff4d6d','#ffabbc','#ffe1e4'][i%3]}" d="M50 86C-14 44 8 6 28 6 42 6 50 20 50 20S58 6 72 6C92 6 114 44 50 86z"/></svg>`;
+    document.body.append(d);
+    const a=Math.random()*6.28, r=120+Math.random()*innerHeight*.5, s=.5+Math.random();
+    d.animate([{transform:'translate(-50%,-50%) scale(0)',opacity:1},{transform:`translate(${Math.cos(a)*r*.6}px,${Math.sin(a)*r}px) scale(${s})`,opacity:1,offset:.6},{transform:`translate(${Math.cos(a)*r*.7}px,${Math.sin(a)*r+160}px) scale(${s})`,opacity:0}],{duration:1800+Math.random()*1200,easing:'ease-out'}).onfinish=()=>d.remove();
+  }
+};
+$('yes').onclick=()=>{go(4);burst()};
+$('more').onclick=burst;
+}
+</script>
+</body>
+</html>
